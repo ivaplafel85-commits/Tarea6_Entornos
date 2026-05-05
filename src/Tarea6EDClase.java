@@ -30,5 +30,6 @@ public class Tarea6EDClase {
             System.out.println("Enviado");
         }
     }
-    
+    // Versión 2: Añadiendo un mensaje de confirmación extra
+    System.out.println("Proceso de descuento finalizado con éxito.");
 } 
